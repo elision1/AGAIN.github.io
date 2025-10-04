@@ -1,0 +1,160 @@
+/* === Общие стили === */
+
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+/* Сделать html и body флекс-контейнерами, чтобы выровнять по вертикали */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Обернутый основной контент, который будет растягиваться */
+main {
+  flex: 1;
+}
+
+/* Остальные стили остаются без изменений */
+footer {
+  text-align: center;
+  background-color: #222;
+  color: #ddd;
+  padding: 15px;
+  font-size: 2rem;
+}
+
+/* === Шапка === */
+header {
+  background: linear-gradient(90deg, #c56cf0, #5f27cd);
+  color: white;
+  text-align: center;
+  padding: 50px 30px;
+}
+
+header {
+  background: url('https://upload.wikimedia.org/wikipedia/commons/7/76/Tame_Impala-3760_%2818222291464%29.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  position: relative;
+}
+
+header::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.4); /* затемнение для читаемости текста */
+  z-index: 0;
+}
+
+header h1, header p {
+  position: relative;
+  z-index: 1;
+}
+/* === Навигация === */
+nav {
+  background-color: #222;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ff9ff3;
+}
+
+/* === Контент === */
+main {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section {
+  margin-bottom: 50px;
+}
+
+section h2 {
+  border-bottom: 3px solid #5f27cd;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+
+/* === Фото и видео === */
+img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* === Подвал === */
+footer {
+  text-align: center;
+  background-color: #222;
+  color: #ddd;
+  padding: 15px;
+  font-size: 0.9rem;
+}
+.media-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.media-gallery img {
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.media-gallery img:hover {
+  transform: scale(1.05);
+}
+.audio {
+  display: flex;
+  flex-direction: column; /* расположение сверху вниз */
+  align-items: center;
+  width: 300px;
+  margin: 20px auto;
+}
+
+.player-container {
+  /* чтобы стили применялись к контейнеру, если потребуется */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.track-name {
+  margin-bottom: 10px; /* расстояние между названием и плеером */
+  font-weight: bold;
+  font-size: 16px;
+  /* добавьте цвет по желанию */
+}
+
